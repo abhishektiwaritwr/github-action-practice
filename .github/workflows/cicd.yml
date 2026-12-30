@@ -8,3 +8,15 @@ jobs:
     steps:
       - name: test the code
         run: echo "test the code"
+
+  build:  
+   runs-on: ubuntu-latest
+   steps:
+     - name: build the code
+       run: echo "build the code"
+
+  test:
+   runs-on: ubuntu-latest
+   steps:
+     - name: test the code
+       run: echo "test the coe for deploy"
