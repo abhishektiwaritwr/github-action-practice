@@ -6,17 +6,25 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps:
-      - name: test the code
-        run: echo "test the code"
+      - name: clone  the code
+        run: echo "cloning the code"
 
-  build:  
+  build:
+   needs: [code]
    runs-on: ubuntu-latest
    steps:
      - name: build the code
        run: echo "build the code"
 
   test:
+   needs: [build]
    runs-on: ubuntu-latest
    steps:
      - name: test the code
        run: echo "test the coe for deploy"
+  deploy:
+   needs: [build , test ]
+   runs-on: ubuntu-latest
+   steps:
+     - name: deploy the code
+       run: echo "deploy the code"
