@@ -1,9 +1,10 @@
-name: cicd  
-on: workflow_dispatch 
+name: cicd
+
+on: workflow_dispatch
 
 jobs:
   code:
-   runs-on: ubuntu-latest
-   steps:
-   - name: test the code
-    run: echo "test the code"
+    runs-on: ubuntu-latest
+    steps:
+      - name: test the code
+        run: echo "test the code"
